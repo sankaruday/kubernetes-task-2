@@ -1,0 +1,7 @@
+eksctl create cluster \
+  --name demo-cluster-small \
+  --region ap-south-1 \
+  --zones ap-south-1a,ap-south-1b \
+  --nodes 2 \
+  --node-type t3.small \
+  --managed
